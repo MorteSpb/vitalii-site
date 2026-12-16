@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  КРАТКАЯ ВЕРСИЯ САЙТА — Виталий Вербицкий
+  ------------------------------------------------------------
+  Доступна по адресу:  /short   (а также /index-short.html)
+  Полная версия:       /        (index.html)
+
+  Использует ТЕ ЖЕ styles.css и script.js, что и полная версия.
+  Своих стилей у неё нет — правь styles.css, изменения применятся к обеим.
+
+  ЧЕМ ОТЛИЧАЕТСЯ ОТ ПОЛНОЙ:
+    - формулировки короткие («короткий удар» вместо «результат + механика»)
+    - по 3 буллета на место работы вместо 7–10
+    - нет секций «Подход», «Навыки», «Образование»
+    - 3 отзыва вместо 6
+    - AI-блок сжат до одного абзаца со списком
+
+  СТРУКТУРА (ищи комментарии [СЕКЦИЯ N]):
+    1. HEADER  2. HERO  3. METRICS  4. EXPERIENCE
+    5. AI      6. TESTIMONIALS      7. CONTACT     8. FOOTER
+  ============================================================
+-->
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Виталий Вербицкий — Senior Product Manager (кратко)</title>
+  <meta name="description" content="Краткое резюме: Senior Product Manager, B2B SaaS и технические интеграции. Ключевые результаты в цифрах и опыт на одной странице.">
+  <meta name="author" content="Виталий Вербицкий">
+  <!-- noindex, чтобы поисковики не считали это дублем полной версии.
+       На доступность по ссылке это никак не влияет. -->
+  <meta name="robots" content="noindex, follow">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Виталий Вербицкий — Senior Product Manager">
+  <meta property="og:description" content="B2B SaaS и технические интеграции. Ключевые результаты в цифрах.">
+  <meta property="og:locale" content="ru_RU">
+
+  <meta name="theme-color" content="#0A0B0D">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230A0B0D'/><text x='50' y='68' font-family='Georgia,serif' font-size='52' fill='%23C8A46A' text-anchor='middle'>VV</text></svg>">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#hero" class="skip-link">Перейти к содержимому</a>
+
+<!-- ============ [СЕКЦИЯ 1] HEADER ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#hero" class="logo" aria-label="В начало">
+      <span class="logo__mark">VV</span>
+      <span class="logo__text">Виталий Вербицкий</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <ul class="nav__list">
+        <li><a href="#experience" class="nav__link">Опыт</a></li>
+        <li><a href="#ai" class="nav__link">AI</a></li>
+        <li><a href="#testimonials" class="nav__link">Отзывы</a></li>
+        <li><a href="#contact" class="nav__link">Контакты</a></li>
+        <!-- Переход на полную версию -->
+        <li><a href="index.html" class="nav__link nav__link--switch">Подробно &rarr;</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Переключить тему">
+        <svg class="icon icon--moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon icon--sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+
+      <a href="https://t.me/Vitalii_Verbitskii" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 13.2l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.5 1.4z"/></svg>
+        Написать
+      </a>
+
+      <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ [СЕКЦИЯ 2] HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__top reveal">
+          <span class="badge">
+            <span class="badge__dot" aria-hidden="true"></span>
+            AI-агенты в проде
+          </span>
+          <p class="eyebrow">Санкт-Петербург · удалённо / гибрид · открыт к предложениям</p>
+        </div>
+
+        <h1 class="hero__title reveal">
+          Senior Product&nbsp;Manager<span class="accent"> / </span>Product&nbsp;Lead
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          B2B SaaS и сложные интеграции. Строю продуктовые системы,
+          которые <strong>приносят выручку</strong> и <strong>снижают издержки</strong>.
+        </p>
+
+        <ul class="hero__facts reveal">
+          <li><span>14 лет</span> общего опыта</li>
+          <li><span>5+ лет</span> в продукте</li>
+          <li><span>1 млн+</span> MAU</li>
+        </ul>
+
+        <div class="hero__cta reveal">
+          <a href="https://t.me/Vitalii_Verbitskii" class="btn btn--primary" target="_blank" rel="noopener">Обсудить роль</a>
+          <a href="index.html" class="btn btn--ghost">Подробная версия</a>
+        </div>
+      </div>
+
+      <div class="hero__photo reveal" aria-hidden="true">
+        <div class="photo-frame">
+          <span class="photo-frame__initials">ВВ</span>
+          <img src="photo.jpg" alt="" id="heroPhoto" loading="eager" width="880" height="1100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ [СЕКЦИЯ 3] METRICS ============ -->
+  <section class="section section--tight" id="metrics">
+    <div class="container">
+      <p class="section__label reveal">Результаты в цифрах</p>
+
+      <div class="metrics metrics--hero">
+        <div class="metric metric--lg reveal">
+          <span class="metric__value">0 &rarr; 82,5<small> млн ₽</small></span>
+          <p class="metric__label">выручка IT-направления, запущенного с нуля<br><span class="metric__sub">прибыль 44,1 млн ₽</span></p>
+        </div>
+        <div class="metric metric--lg reveal">
+          <span class="metric__value">+37,6<small>%</small></span>
+          <p class="metric__label">MRR направления после запуска новых продуктов<br><span class="metric__sub">CR +16,1%, NPS +8,8%</span></p>
+        </div>
+        <div class="metric metric--lg reveal">
+          <span class="metric__value">6,3<small> млн ₽</small></span>
+          <p class="metric__label">выручки удержано: предотвратил уход ключевого B2B-клиента<br><span class="metric__sub">и снял юридические риски</span></p>
+        </div>
+      </div>
+
+      <ul class="metrics-strip reveal">
+        <li><b>+51,9%</b> MAU</li>
+        <li><b>95%+</b> качество базы данных</li>
+        <li><b>11 &rarr; 3 дня</b> time-to-market</li>
+        <li><b>100%</b> автоматизация биллинга</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ [СЕКЦИЯ 4] EXPERIENCE — по 3 пункта на место ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section__label reveal">Опыт</p>
+      <h2 class="section__title reveal">Главное за 14 лет</h2>
+
+      <div class="timeline">
+
+        <article class="job reveal">
+          <div class="job__meta">
+            <span class="job__period">Июнь 2023 — наст. время</span>
+            <span class="job__company">Яндекс</span>
+            <span class="job__tag">PropTech · B2B SaaS</span>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Менеджер продукта — PropTech Platform</h3>
+            <p class="job__summary">
+              B2B SaaS для девелоперов и управляющих организаций: CRM, iOS/Android,
+              смарт-системы зданий, контакт-центр. MAU 1&nbsp;млн+, DAU 200&nbsp;тыс.+
+            </p>
+            <ul class="job__points">
+              <li>Три новых продукта: <strong>+37,6% MRR, +51,9% MAU, +16,1% CR</strong>.</li>
+              <li>Два платных B2B-модуля: <strong>+12% MRR и 6,3 млн ₽ удержанной выручки</strong>.</li>
+              <li>Мультипровайдерность в «Умных зданиях» — сотни объектов открыты для монетизации.</li>
+              <li>Единая авторизация экосистемы: <strong>70%+ пользователей</strong> мигрировали.</li>
+              <li>Два <strong>AI-агента в продакшене</strong>: речевая аналитика и анализ робообзвона.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job__meta">
+            <span class="job__period">Октябрь 2022 — Март 2025</span>
+            <span class="job__company">EdTech-стартап «Неваляшка»</span>
+            <span class="job__tag">Личный проект</span>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Основатель продукта</h3>
+            <ul class="job__points">
+              <li>MVP в формате чат-бота: проверил спрос без полноценной разработки.</li>
+              <li><strong>+26,1% к конверсии онбординга</strong> и +20,7% в первую покупку.</li>
+              <li>Собрал аналитику с нуля без аналитика: события → БД → BI через SQL.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job__meta">
+            <span class="job__period">Ноябрь 2020 — Сентябрь 2022</span>
+            <span class="job__company">Школа безопасных инвестиций FIN-RA</span>
+            <span class="job__tag">FinTech · EdTech</span>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Менеджер продукта — FinTech и образовательные продукты</h3>
+            <ul class="job__points">
+              <li>Запустил IT-направление с нуля: <strong>82,5 млн ₽ выручки, 44,1 млн ₽ прибыли</strong>.</li>
+              <li>Time-to-market <strong>11 → 3 дня</strong>: вывод продуктов быстрее в 3,7 раза.</li>
+              <li>Автоматизация процессов: рост компании <strong>+64% г/г при +12% штата</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job__meta">
+            <span class="job__period">Август 2012 — Июль 2019</span>
+            <span class="job__company">ОАО «РЖД»</span>
+            <span class="job__tag">Управление · Экономика</span>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Ведущий экономист &rarr; Помощник начальника дирекции</h3>
+            <ul class="job__points">
+              <li>План по прибыли <strong>107,4%</strong>, себестоимость −2,9% — переведён в аппарат управления.</li>
+              <li>Цифровая трансформация процессов: дирекция — <strong>1-е место</strong> среди коллективов ОАО «РЖД» в 2017.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ [СЕКЦИЯ 5] AI ============ -->
+  <section class="section section--alt section--ai" id="ai">
+    <div class="container">
+      <div class="grid-2">
+        <div class="reveal">
+          <p class="section__label"><span class="ai-pulse" aria-hidden="true"></span>AI-фактор</p>
+          <h2 class="section__title">AI как инструмент, а не как модное слово</h2>
+          <p class="prose">
+            Два агента в продакшене плюс ежедневное использование LLM
+            в продуктовой работе. Этот сайт — тоже пример: написан в паре
+            с AI-агентом и развёрнут в Docker на собственном VPS.
+          </p>
+        </div>
+        <div class="ai-list carousel reveal">
+          <div class="ai-item">
+            <svg class="ai-item__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v10M8 6v7M16 6v7M4 9v2M20 9v2M6 18h12"/></svg>
+            <h3>Речевая аналитика звонков</h3>
+            <p>AI-агент разбирает обращения в контакт-центр: паттерны, качество обработки, точки роста.</p>
+          </div>
+          <div class="ai-item">
+            <svg class="ai-item__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 3v18h18M7 15l4-5 3 3 5-7"/></svg>
+            <h3>Анализ робообзвона</h3>
+            <p>Контроль эффективности обзвона должников — сбор дебиторки стал измеримым.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ [СЕКЦИЯ 6] TESTIMONIALS — 3 отзыва ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <p class="section__label reveal">Обратная связь</p>
+      <h2 class="section__title reveal">Что говорят коллеги</h2>
+
+      <div class="quotes carousel">
+        <figure class="quote reveal">
+          <blockquote>Взял на себя ключевые системные задачи, без которых дальнейшее масштабирование было бы невозможно. Стабильно усиливает продукт, процессы и команды вокруг себя.</blockquote>
+          <figcaption><span class="quote__role">Заместитель CPO</span></figcaption>
+        </figure>
+
+        <figure class="quote reveal">
+          <blockquote>Огромная работа по проработке задач, корнер-кейсов и целей — все задачи понятны и мне, и разработчикам. Всегда хочет разобраться со всех сторон, включая техническую: сам пишет SQL для анализа.</blockquote>
+          <figcaption><span class="quote__role">Тимлид команды разработки</span></figcaption>
+        </figure>
+
+        <figure class="quote reveal">
+          <blockquote>Партнёрство, а не микроменеджмент. Подсвечивает технические ограничения и бизнес-логику, которые я могу не знать, — это позволяет предлагать решения, которые легко реализуемы.</blockquote>
+          <figcaption><span class="quote__role">Продуктовый дизайнер</span></figcaption>
+        </figure>
+      </div>
+
+      <p class="quotes__more reveal">
+        <a href="index.html#testimonials">Ещё три отзыва в подробной версии &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ [СЕКЦИЯ 7] CONTACT ============ -->
+  <section class="section section--contact" id="contact">
+    <div class="container">
+      <div class="contact">
+        <p class="section__label reveal">Контакты</p>
+        <h2 class="contact__title reveal">Обсудим роль или задачу?</h2>
+        <p class="contact__text reveal">
+          Открыт к предложениям уровня Senior Product Manager / Product Lead.
+          Отвечаю обычно в течение дня.
+        </p>
+
+        <div class="contact__links reveal">
+          <a href="https://t.me/Vitalii_Verbitskii" class="contact__link" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 13.2l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.5 1.4z"/></svg>
+            <span><strong>Telegram</strong>@Vitalii_Verbitskii</span>
+          </a>
+          <a href="mailto:vvverbickiy@gmail.com" class="contact__link">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 6.5L21 6"/></svg>
+            <span><strong>Email</strong>vvverbickiy@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ [СЕКЦИЯ 8] FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__name">Виталий Вербицкий — Senior Product Manager</p>
+    <div class="footer__links">
+      <a href="https://t.me/Vitalii_Verbitskii" target="_blank" rel="noopener">Telegram</a>
+      <a href="mailto:vvverbickiy@gmail.com">Email</a>
+      <a href="index.html">Подробная версия &rarr;</a>
+    </div>
+    <p class="footer__note">© <span id="year">2026</span> · Собрано вручную с AI. Без трекеров и внешних запросов.</p>
+  </div>
+</footer>
+
+<a href="https://t.me/Vitalii_Verbitskii" class="fab" id="fab" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 13.2l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.5 1.4z"/></svg>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
